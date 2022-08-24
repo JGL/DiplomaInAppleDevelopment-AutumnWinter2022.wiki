@@ -51,6 +51,8 @@ The [Apple Developer resources site](https://developer.apple.com/design/resource
 * [60 Second Prototyping](https://developer.apple.com/videos/play/wwdc2017/818/)
 * [Prototyping for AR](https://developer.apple.com/videos/play/wwdc2018/808/)
 
+The [App Design Workbook](https://education-static.apple.com/coding-club-kit/appworkbook.key) is an [Apple Keynote](https://www.apple.com/uk/keynote/) file, created by Apple designed to take you through the process of designing and prototyping an app for iOS.
+
 The [Apple Developer Design site](https://developer.apple.com/design/) - central place for all of Apple's Design documentation and content.
 
 The [Human Interface Guidelines aka HIG](https://developer.apple.com/design/human-interface-guidelines/guidelines/overview) are Apple's official guidelines for designing apps for any of the Apple platforms. Not just guidelines, but amazing best practice for design in general.
