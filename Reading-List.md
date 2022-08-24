@@ -2,13 +2,13 @@
 
 In Coding One, we'll start by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
 
-[Download the Develop in Swift Fundamentals for Xcode 13 Student Guide](https://apple.co/developinswiftfundamentals)
-[Download the Develop in Swift Fundamentals for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftfundamentalstg)
+* [Download the Develop in Swift Fundamentals for Xcode 13 Student Guide](https://apple.co/developinswiftfundamentals)
+* [Download the Develop in Swift Fundamentals for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftfundamentalstg)
 
 In addition, you should download the projects files for both the Student and Teacher Guides - the example files for the Student Guide are good starting points, with the example files for the Teacher Guide containing completed apps:
 
-[Download the Develop in Swift Fundamentals Student Guide project files](https://education-static.apple.com/fundamentals/xcode13/student.zip)
-[Download the Develop in Swift Fundamentals Teacher Guide project files](https://education-static.apple.com/fundamentals/xcode13/teacher.zip)
+* [Download the Develop in Swift Fundamentals Student Guide project files](https://education-static.apple.com/fundamentals/xcode13/student.zip)
+* [Download the Develop in Swift Fundamentals Teacher Guide project files](https://education-static.apple.com/fundamentals/xcode13/teacher.zip)
 
 Later, we'll be working through the following SwiftUI tutorials from Apple:
 
@@ -20,13 +20,13 @@ Later, we'll be working through the following SwiftUI tutorials from Apple:
 
 In Product One, we'll be working through the official Apple textbook "Develop in Swift Explorations", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
 
-[Download the Develop in Swift Explorations for Xcode 13 Student Guide](https://apple.co/developinswiftexplorations)
-[Download the Develop in Swift Explorations for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftexplorationstg)
+* [Download the Develop in Swift Explorations for Xcode 13 Student Guide](https://apple.co/developinswiftexplorations)
+* [Download the Develop in Swift Explorations for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftexplorationstg)
 
 In addition, you should download the project files for both the Student and Teacher Guides - the example files for the Student Guide are good starting points, with the example files for the Teacher Guide containing completed apps:
 
-[Download the Develop in Swift Explorations Student Guide project files](https://education-static.apple.com/explorations/xcode13/student.zip)
-[Download the Develop in Swift Explorations Teacher Guide project files](https://education-static.apple.com/explorations/xcode13/teacher.zip)
+* [Download the Develop in Swift Explorations Student Guide project files](https://education-static.apple.com/explorations/xcode13/student.zip)
+* [Download the Develop in Swift Explorations Teacher Guide project files](https://education-static.apple.com/explorations/xcode13/teacher.zip)
 
 ## ML One: Introducing Machine Learning with Core ML
 
