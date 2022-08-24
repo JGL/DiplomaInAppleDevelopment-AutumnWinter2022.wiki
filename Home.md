@@ -64,3 +64,5 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 [Apple Official Education pricing](https://www.apple.com/uk-edu/shop/education-pricing) you can get large discounts on Apple hardware and software by taking advantage of their Apple Education pricing program.
 
 [Apple Developer Membership comparison](https://developer.apple.com/support/compare-memberships/) - you can develop apps using Xcode using just your (free) AppleID (the same ID you use for the iOS or macOS App Store or Apple Music or Apple TV) but you can also pay £99 a year to be able to release apps on the various app stores. I'm currently investigating getting discounts on the £99 fee.
+
+[Daring Fireball](https://daringfireball.net) - the original and most popular Apple blog.
