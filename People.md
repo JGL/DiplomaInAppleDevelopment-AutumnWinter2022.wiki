@@ -2,7 +2,7 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 
 - How to you want people to address you? Joel, he/him
 - How are you feeling today? Excited!
-- What course are you doing at UAL? I'm a lecturer on the Diploma in Creative Computing at the Creative Computing Institute
+- What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
 - Favourite song at the moment? [Sandstone by Nathan Fake](https://www.youtube.com/watch?v=__M7OE5uVbU)
 - Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it](https://www.valiz.nl/en/publications/caps-lock.html)
 - Favourite artist at the moment: Annie Albers
