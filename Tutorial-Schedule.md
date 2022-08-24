@@ -1,7 +1,4 @@
-Tutorials take place every Monday in two sessions:
-
-- Remote session 1: 1030-1300
-- Remote session 2: 1400-1730
+Tutorials take place every Monday in one session: 1030-1300
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
