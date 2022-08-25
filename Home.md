@@ -43,6 +43,8 @@
 
 A [complete list of all the technologies that Apple support - aka all the different official libraries of code that you can use to make software for any of the Apple platforms](https://developer.apple.com/documentation/technologies).
 
+A [page of free machine learning models to use with Core ML](https://developer.apple.com/machine-learning/models/). [All the Machine Learning Resources on Apple Developer](https://developer.apple.com/machine-learning/).
+
 [The Swift Package index](https://swiftpackageindex.com) is a great resource for finding pre-packaged Swift code libraries - open source code that you can use in your projects from developers outside of Apple itself.
 
 [The Awesome-Swift topic](https://github.com/topics/awesome?l=swift) from GitHub, a list of lists of open source resources for Swift, SwiftUI and other useful Apple development tools and content.
