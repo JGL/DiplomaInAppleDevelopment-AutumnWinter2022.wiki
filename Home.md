@@ -8,6 +8,12 @@
 
 [Here are the people on this course](People).
 
+[A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
+
+[A guide how to sign up for a free account at GitHub](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account).
+
+[An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
+
 ## External Resources:
 
 ### Apps for your MacBook or iPhone or iPad
