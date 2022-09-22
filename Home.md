@@ -2,6 +2,8 @@
 
 ## Internal Resources:
 
+[Please see the general CCI wiki for lots of resources on borrowing equipment, information about the technical team and lots of useful FAQs (frequently asked questions)](https://wiki.cci.arts.ac.uk).
+
 [Here is the Reading List](Reading-List).
 
 [Here is the Tutorial Schedule](Tutorial-Schedule).
