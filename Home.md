@@ -1,6 +1,6 @@
-# Welcome to the Creative Coding Institute's 2022 Diploma in Apple Development Block 1 wiki!
+# Welcome to the Creative Coding Institute's 2022 Diploma in Apple Development Block 1 wiki
 
-## Internal Resources:
+## Internal Resources
 
 [Please see the general CCI wiki for lots of resources on borrowing equipment, information about the technical team and lots of useful FAQs (frequently asked questions)](https://wiki.cci.arts.ac.uk).
 
@@ -16,7 +16,7 @@
 
 [An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
 
-## External Resources:
+## External Resources
 
 ### Apps for your MacBook or iPhone or iPad
 
@@ -24,7 +24,7 @@
 
 [Swift Playgrounds is an official Apple app available for macOS and iPadOS that is great for learning Swift and SwiftUI](https://developer.apple.com/swift-playgrounds/).
 
-[The Apple Developer macOS app](https://apps.apple.com/us/app/apple-developer/id640199958) an easy way of downloading tutorials and videos from World Wide Developer Conference (WWDC, Apple's annual developer conference, also known as dubdub).
+[The Apple Developer macOS app](https://apps.apple.com/us/app/apple-developer/id640199958) an easy way of downloading tutorials and videos from World Wide Developer Conference (WWDC, Apple's annual developer conference, also known as dubdubs).
 
 [The Apple Developer iOS app](https://apps.apple.com/gb/app/apple-developer/id640199958) - same as above, but for your iPhone. Great for downloading videos from WWDC to watch while you are commuting to college and back (hint hint!).
 
