@@ -1,5 +1,6 @@
-Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Joel Gethin Lewis 
 
+- aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Joel, he/him
 - How are you feeling today? Excited!
 - What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
@@ -8,8 +9,9 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
-Sophie Yauaka aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Sophie Yau
 
+- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? TBC
 - How are you feeling today? TBC
 - What course are you doing at UAL? TBC
@@ -19,8 +21,9 @@ Sophie Yauaka aka [??? - via the Wu-Tang name generator that Donald Glover used 
 - Favourite thing to do at the moment: TBC
 
 
-Ying-Chen Liuaka aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Ying-Chen Liu
 
+- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? TBC
 - How are you feeling today? TBC
 - What course are you doing at UAL? TBC
@@ -29,8 +32,9 @@ Ying-Chen Liuaka aka [??? - via the Wu-Tang name generator that Donald Glover us
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
-Maria Zikouaka aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Maria Zikouaka 
 
+- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? TBC
 - How are you feeling today? TBC
 - What course are you doing at UAL? TBC
@@ -39,8 +43,9 @@ Maria Zikouaka aka [??? - via the Wu-Tang name generator that Donald Glover used
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
-Zac Slateraka aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Zac Slater
 
+- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? TBC
 - How are you feeling today? TBC
 - What course are you doing at UAL? TBC
@@ -49,8 +54,9 @@ Zac Slateraka aka [??? - via the Wu-Tang name generator that Donald Glover used 
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
-Chiara Arrigoaka aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Chiara Arrigo
 
+- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? TBC
 - How are you feeling today? TBC
 - What course are you doing at UAL? TBC

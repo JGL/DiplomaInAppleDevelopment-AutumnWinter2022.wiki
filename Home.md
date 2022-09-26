@@ -32,7 +32,7 @@
 
 ### Documentation
 
-[A Swift Tour](https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html) from the official [swift.org](https://www.swift.org) site. A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [The official Swift Programming Language (Swift 5.7) guide from Apple](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
+[A Swift Tour](https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html) from the official [swift.org](https://www.swift.org) site. A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). A good book to download is [The official Swift Programming Language (Swift 5.7) guide from Apple](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
 
 [The Apple Developer Documentation homepage](https://developer.apple.com/documentation) - the place to find the latest official documentation, videos and sample code from Apple.
 

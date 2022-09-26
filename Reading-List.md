@@ -16,7 +16,7 @@ Later, we'll be working through the following SwiftUI tutorials from Apple:
 1. The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
 1. The [Introducing SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui) from Apple. "SwiftUI is a modern way to declare user interfaces for any Apple platform. Create beautiful, dynamic apps faster than ever before".
 
-As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/) is a great resource.
+As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/) is a great resource, [downloadable here](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
 
 ## Product One: Team App Design, User Experience Research and Rapid prototyping
 
@@ -35,11 +35,9 @@ Two other books which are relevant:
 1. [Costanza-Chock, S. (2020) Design Justice: Community-Led Practices to Build the Worlds We Need. MIT Press](https://mitpress.mit.edu/9780262043458/). This book is also [available electronically for free](https://direct.mit.edu/books/book/4605/Design-JusticeCommunity-Led-Practices-to-Build-the), it is also [available in a website from](https://design-justice.pubpub.org).
 2. [Stopher, B. et al. (2021) Design and Digital Interfaces: Designing with Aesthetic and Ethical Awareness. London, UK ; New York, NY, USA: Bloomsbury Visual Arts](https://www.bloomsbury.com/uk/design-and-digital-interfaces-9781350068285/).
 
-As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/) is a great resource.
-
 In addition, [The Human Interface Guidelines (HIG) from Apple](https://developer.apple.com/design/human-interface-guidelines/) is another, more design-orientated resource.
 
-Finally, [the Apple Developer Design homepage](https://developer.apple.com/design/) and [the Apple Developer Videos Design collection](https://developer.apple.com/videos/design/) are regularly updated with new content..
+Finally, [the Apple Developer Design homepage](https://developer.apple.com/design/) and [the Apple Developer Videos Design collection](https://developer.apple.com/videos/design/) are regularly updated with new content.
 
 ## ML One: Introducing Machine Learning with Core ML
 
