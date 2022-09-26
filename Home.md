@@ -32,11 +32,11 @@
 
 ### Documentation
 
-[A Swift Tour](https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html) from the official [swift.org](https://www.swift.org) site. A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)).
+[A Swift Tour](https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html) from the official [swift.org](https://www.swift.org) site. A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [The official Swift Programming Language (Swift 5.7) guide from Apple](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
 
 [The Apple Developer Documentation homepage](https://developer.apple.com/documentation) - the place to find the latest official documentation, videos and sample code from Apple.
 
-[The Apple Developer Video homepage](https://developer.apple.com/videos/) - over a decade of videos from WWDC. So many brilliant videos and tutorials here.
+[The Apple Developer Video homepage](https://developer.apple.com/videos/) - over a decade of videos from Apple's annual WorldWide Developer's Conference (WWDC or dubdubs). So many brilliant videos and tutorials here.
 
 * The [Develop Apps for iOS](https://developer.apple.com/tutorials/app-dev-training) tutorial from Apple. "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps".
 * The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
