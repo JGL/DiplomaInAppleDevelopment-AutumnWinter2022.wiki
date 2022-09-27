@@ -9,3 +9,5 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 3. 1130-1150: Maria Zikou
 4. 1200-1220: Zac Slater
 5. 1230-1250: Chiara Arrigo
+
+Every week will be like this as long as Sophie can keep waking up on time!
