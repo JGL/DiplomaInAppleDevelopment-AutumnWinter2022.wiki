@@ -45,14 +45,14 @@
 
 ## Zac Slater
 
-- aka Master Warlock
-- How do you want people to address you? He/Him
-- How are you feeling today? Really fucking excited!
+- aka Master Warlock 🧙🏻‍♂️
+- How do you want people to address you? He/Him 👨🏼
+- How are you feeling today? Really fucking excited! 🥂
 - What course are you doing at UAL? Product & Furniture Design 🪑
 - Favourite song at the moment? New Again by Kanye West ⬛️
 - Favourite book at the moment? Simple by Yotam Ottolenghi 🍋 or Falastin by Sami Tamimi 🇵🇸
 - Favourite artist at the moment: Olufar Eliasson ☀️
-- Favourite thing to do at the moment: Stupid Facebook Marketplace purchases
+- Favourite thing to do at the moment: Stupid Facebook Marketplace purchases 📘
 
 ## Chiara Arrigo
 
