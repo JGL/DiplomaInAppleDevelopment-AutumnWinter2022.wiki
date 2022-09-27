@@ -2,7 +2,7 @@ Tutorials take place every Monday in one session: 1030-1300
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Week 1 - Monday 3rd October 2022 (week 40 of 52)
+## ~~Week 1 - Monday 3rd October 2022 (week 40 of 52)~~ ALL WEEKS!
 
 1. 1030-1050: Sophie Yau
 2. 1100-1120: Ying-Chen Liu
