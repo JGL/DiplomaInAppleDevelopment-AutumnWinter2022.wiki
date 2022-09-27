@@ -32,7 +32,7 @@
 - Favourite artist at the moment: TBC
 - Favourite thing to do at the moment: TBC
 
-## Maria Zikouaka 
+## Maria Zikou 
 
 - aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? TBC
