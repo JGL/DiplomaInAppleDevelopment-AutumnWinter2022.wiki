@@ -14,7 +14,7 @@
 - aka Thunderous Commanderer ⚡ 
 - How to you want people to address you? She/Her 👧 
 - How are you feeling today? So ecstatic, can't stop smiling hehe :p
-- What course are you doing at UAL? Graphic Communication Design @ CSM
+- What course are you doing at UAL? Graphic Communication Design @ CSM ❤️ 
 - Favourite song at the moment? There She Goes - The La's (Watching Gilmore Girls right now)
 - Favourite book at the moment? Girls that Invest as I am trying not to be broke again!
 - Favourite artist at the moment: Erika De Casier as I just saw her live at Prima Vera in Barcelona!(music) or Hilma af Klint
