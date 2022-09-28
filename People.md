@@ -23,14 +23,14 @@
 
 ## Ying-Chen Liu
 
-- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? TBC
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- aka Wacko Artist 🖌
+- How to you want people to address you? She/Her
+- How are you feeling today? So excited! ☺️
+- What course are you doing at UAL? Fashion buying and merchandising @ LCF
+- Favourite song at the moment? Under the Skin by Sunset Rollercoaster
+- Favourite book at the moment? The thing around your neck by Chimamanda Ngozi Adichie
+- Favourite artist at the moment: Elephant Gym has been my favorite band recently 🐘
+- Favourite thing to do at the moment: lay in my bed and do nothing 🛌
 
 ## Maria Zikou 
 
