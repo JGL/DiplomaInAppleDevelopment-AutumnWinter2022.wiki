@@ -34,14 +34,14 @@
 
 ## Maria Zikou 
 
-- aka [??? - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? TBC
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- aka X-cessive Watcher (don't ask)
+- How to you want people to address you? she/her
+- How are you feeling today? Excited! :D
+- What course are you doing at UAL? 3D Computer Animation at LCC
+- Favourite song at the moment? Nan Chun by SE SO NEON! 
+- Favourite book at the moment? The Art/Animation Book for Spider-verse! It has so much inspiration for my future projects.
+- Favourite artist at the moment: Alberto Mielgo (the guy behind Jibaro and The Witness on Netflix!)
+- Favourite thing to do at the moment: Make art with my friends <3
 
 ## Zac Slater
 
