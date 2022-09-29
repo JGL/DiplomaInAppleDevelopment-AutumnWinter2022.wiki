@@ -56,11 +56,11 @@
 
 ## Chiara Arrigo
 
-- aka Lazy-assed Killah (so accurate) 
+- aka Lazy-assed Killah  (so accurate) 
 - How to you want people to address you? She/Her 
 - How are you feeling today? Veeery excited 
 - What course are you doing at UAL? Graphic Design at Camberwell 
-- Favourite song at the moment? TBC
-- Favourite book at the moment? 
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: Walking around London and take pictures 
+- Favourite song at the moment? Feed your head - Paul Kalkbrenner 
+- Favourite book at the moment? Atomic Habits by James Clear, it's giving me good tips 
+- Favourite artist at the moment: nonotak studio 
+- Favourite thing to do at the moment: Walking around London and take pictures 📷 
