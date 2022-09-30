@@ -5,7 +5,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 ## ~~Week 1 - Monday 3rd October 2022 (week 40 of 52)~~ ALL WEEKS!
 
 1. 1030-1050: Sophie Yau
-2. 1100-1120: Ying-Chen Liu
+2. 1100-1120: Ying-Chen Liu aka Emily
 3. 1130-1150: Maria Zikou
 4. 1200-1220: Zac Slater
 5. 1230-1250: Chiara Arrigo
