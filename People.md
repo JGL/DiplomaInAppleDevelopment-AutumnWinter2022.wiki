@@ -16,8 +16,8 @@
 - How are you feeling today? So ecstatic, can't stop smiling hehe :p
 - What course are you doing at UAL? [Graphic Communication Design @ CSM](https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm) ❤️ 
 - Favourite song at the moment? [There She Goes - The La's](https://youtu.be/CZXLLMbJdZ4)(Watching Gilmore Girls right now)
-- Favourite book at the moment? Girls that Invest as I am trying not to be broke again!
-- Favourite artist at the moment: Erika De Casier as I just saw her live at Prima Vera in Barcelona!(music) or Hilma af Klint
+- Favourite book at the moment? [Girls that Invest book and podcast](https://girlsthatinvest.com/)
+- Favourite artist at the moment: Erika De Casier (music) or Hilma af Klint
 - Favourite thing to do at the moment: Finding cute furniture on Facebook Marketplace for my adorable new place in Angel 👼 
 
 
