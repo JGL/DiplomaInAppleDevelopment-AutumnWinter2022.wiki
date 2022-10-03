@@ -14,7 +14,7 @@
 - aka Thunderous Commanderer ⚡ 
 - How to you want people to address you? She/Her 👧 
 - How are you feeling today? So ecstatic, can't stop smiling hehe :p
-- What course are you doing at UAL? Graphic Communication Design @ CSM ❤️ 
+- What course are you doing at UAL? [Graphic Communication Design @ CSM](https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm) ❤️ 
 - Favourite song at the moment? There She Goes - The La's (Watching Gilmore Girls right now)
 - Favourite book at the moment? Girls that Invest as I am trying not to be broke again!
 - Favourite artist at the moment: Erika De Casier as I just saw her live at Prima Vera in Barcelona!(music) or Hilma af Klint
@@ -26,7 +26,7 @@
 - aka Wacko Artist 🖌
 - How to you want people to address you? She/Her
 - How are you feeling today? So excited! ☺️
-- What course are you doing at UAL? Fashion buying and merchandising @ LCF
+- What course are you doing at UAL? [Fashion buying and merchandising @ LCF](https://www.arts.ac.uk/subjects/fashion-business/undergraduate/ba-hons-fashion-buying-and-merchandising-lcf)
 - Favourite song at the moment? [Under the Skin by Sunset Rollercoaster](https://www.youtube.com/watch?v=BeDWWYpD5M4)
 - Favourite book at the moment? [The thing around your neck by Chimamanda Ngozi Adichie](https://www.goodreads.com/book/show/5587960-the-thing-around-your-neck)
 - Favourite artist at the moment: [Elephant Gym](https://en.wikipedia.org/wiki/Elephant_Gym) has been my favorite band recently 🐘
@@ -37,7 +37,7 @@
 - aka X-cessive Watcher (don't ask)
 - How to you want people to address you? she/her
 - How are you feeling today? Excited! :D
-- What course are you doing at UAL? 3D Computer Animation at LCC
+- What course are you doing at UAL? [3D Computer Animation at LCC](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/undergraduate/ba-hons-animation-lcc)
 - Favourite song at the moment? [Nan Chun by SE SO NEON!](https://www.youtube.com/watch?v=KsznX5j2oQ0) 
 - Favourite book at the moment? [The Art/Animation Book for Spider-verse](https://onanimation.com/2019/01/13/the-art-and-making-of-spider-man-into-the-spider-verse/)! It has so much inspiration for my future projects.
 - Favourite artist at the moment: [Alberto Mielgo](https://en.wikipedia.org/wiki/Alberto_Mielgo) (the guy behind Jibaro and The Witness on Netflix!)
@@ -48,10 +48,10 @@
 - aka Master Warlock 🧙🏻‍♂️
 - How do you want people to address you? He/Him 👨🏼
 - How are you feeling today? Really fucking excited! 🥂
-- What course are you doing at UAL? Product & Furniture Design 🪑
-- Favourite song at the moment? New Again by Kanye West ⬛️
-- Favourite book at the moment? Simple by Yotam Ottolenghi 🍋 or Falastin by Sami Tamimi 🇵🇸
-- Favourite artist at the moment: Olufar Eliasson ☀️
+- What course are you doing at UAL? (Product & Furniture Design @ Chelsea](https://www.arts.ac.uk/subjects/3d-design-and-product-design/undergraduate/ba-hons-product-and-furniture-design-chelsea) 🪑
+- Favourite song at the moment? [New Again by Kanye West](https://www.youtube.com/watch?v=GkAK9eMWztw) ⬛️
+- Favourite book at the moment? [Simple by Yotam Ottolenghi](https://ottolenghi.co.uk/simple) 🍋 or [Falastin by Sami Tamimi](https://www.penguin.co.uk/books/436487/falastin-a-cookbook-by-sami-tamimi-and-tara-wigley-foreword-by-yotam-ottolenghi/9781785038723) 🇵🇸
+- Favourite artist at the moment: [Olafur Eliasson](https://olafureliasson.net) ☀️
 - Favourite thing to do at the moment: Stupid Facebook Marketplace purchases 📘
 
 ## Chiara Arrigo
@@ -59,8 +59,8 @@
 - aka Lazy-assed Killah  (so accurate) 
 - How to you want people to address you? She/Her 
 - How are you feeling today? Veeery excited 
-- What course are you doing at UAL? Graphic Design at Camberwell 
-- Favourite song at the moment? Feed your head - Paul Kalkbrenner 
-- Favourite book at the moment? Atomic Habits by James Clear, it's giving me good tips 
-- Favourite artist at the moment: nonotak studio 
+- What course are you doing at UAL? [Graphic Design at Camberwell](https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-design-camberwell) 
+- Favourite song at the moment? [Feed your head - Paul Kalkbrenner](https://www.youtube.com/watch?v=rH9AriEezeI) 
+- Favourite book at the moment? [Atomic Habits by James Clear](https://jamesclear.com/atomic-habits), it's giving me good tips 
+- Favourite artist at the moment: [nonotak studio](https://nonotak.com) 
 - Favourite thing to do at the moment: Walking around London and take pictures 📷 
