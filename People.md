@@ -38,9 +38,9 @@
 - How to you want people to address you? she/her
 - How are you feeling today? Excited! :D
 - What course are you doing at UAL? 3D Computer Animation at LCC
-- Favourite song at the moment? Nan Chun by SE SO NEON! 
-- Favourite book at the moment? The Art/Animation Book for Spider-verse! It has so much inspiration for my future projects.
-- Favourite artist at the moment: Alberto Mielgo (the guy behind Jibaro and The Witness on Netflix!)
+- Favourite song at the moment? [Nan Chun by SE SO NEON!](https://www.youtube.com/watch?v=KsznX5j2oQ0) 
+- Favourite book at the moment? [The Art/Animation Book for Spider-verse](https://onanimation.com/2019/01/13/the-art-and-making-of-spider-man-into-the-spider-verse/)! It has so much inspiration for my future projects.
+- Favourite artist at the moment: [Alberto Mielgo](https://en.wikipedia.org/wiki/Alberto_Mielgo) (the guy behind Jibaro and The Witness on Netflix!)
 - Favourite thing to do at the moment: Make art with my friends <3
 
 ## Zac Slater
