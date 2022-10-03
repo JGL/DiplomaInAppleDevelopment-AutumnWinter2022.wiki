@@ -27,9 +27,9 @@
 - How to you want people to address you? She/Her
 - How are you feeling today? So excited! ☺️
 - What course are you doing at UAL? Fashion buying and merchandising @ LCF
-- Favourite song at the moment? Under the Skin by Sunset Rollercoaster
-- Favourite book at the moment? The thing around your neck by Chimamanda Ngozi Adichie
-- Favourite artist at the moment: Elephant Gym has been my favorite band recently 🐘
+- Favourite song at the moment? [Under the Skin by Sunset Rollercoaster](https://www.youtube.com/watch?v=BeDWWYpD5M4)
+- Favourite book at the moment? [The thing around your neck by Chimamanda Ngozi Adichie](https://www.goodreads.com/book/show/5587960-the-thing-around-your-neck)
+- Favourite artist at the moment: [Elephant Gym](https://en.wikipedia.org/wiki/Elephant_Gym) has been my favorite band recently 🐘
 - Favourite thing to do at the moment: lay in my bed and do nothing 🛌
 
 ## Maria Zikou 
