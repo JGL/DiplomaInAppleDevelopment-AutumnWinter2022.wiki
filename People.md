@@ -17,7 +17,7 @@
 - What course are you doing at UAL? [Graphic Communication Design @ CSM](https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm) ❤️ 
 - Favourite song at the moment? [There She Goes - The La's](https://youtu.be/CZXLLMbJdZ4)(Watching Gilmore Girls right now)
 - Favourite book at the moment? [Girls that Invest book and podcast](https://girlsthatinvest.com/)
-- Favourite artist at the moment: Erika De Casier (music) or Hilma af Klint
+- Favourite artist at the moment: [Erika De Casier](https://en.wikipedia.org/wiki/Erika_de_Casier) (music) or [Hilma af Klint](https://en.wikipedia.org/wiki/Hilma_af_Klint)
 - Favourite thing to do at the moment: Finding cute furniture on Facebook Marketplace for my adorable new place in Angel 👼 
 
 
