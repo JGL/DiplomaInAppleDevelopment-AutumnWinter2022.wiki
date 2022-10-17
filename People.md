@@ -73,9 +73,7 @@
 - What course are you doing at UAL? I’m studying MSc Creative computing student at CCI  
 - Favourite song at the moment? [Pink moon by Nick Drake](https://music.apple.com/gb/album/pink-moon/1567147188?i=1567147189)  
 - Favourite book at the moment?  
- [Capitalisme et schizophrénie 2 : Mille plateaux](http://www.leseditionsdeminuit.fr/livre-Capitalisme_et_schizophrénie_2___Mille_plateaux-2015-1-1-0-1.html)  
-[1000years](https://www.aiweiwei.com/1000years)  
-[The Country of 'Giant Babies': A Domestic Psychologist Examining the Chinese National Character](https://www.amazon.co.uk/Country-Giant-Babies-Psychologist-Examining/dp/7213076825)  
-- Favourite artist at the moment:   [Aiweiwei](https://www.aiweiwei.com/1000years)  
+ [Capitalisme et schizophrénie 2 : Mille plateaux](http://www.leseditionsdeminuit.fr/livre-Capitalisme_et_schizophrénie_2___Mille_plateaux-2015-1-1-0-1.html), [1000years], (https://www.aiweiwei.com/1000years)  , [The Country of 'Giant Babies': A Domestic Psychologist Examining the Chinese National Character](https://www.amazon.co.uk/Country-Giant-Babies-Psychologist-Examining/dp/7213076825)  
+- Favourite artist at the moment:   [Aiweiwei](https://www.aiweiwei.com/1000years),  
 [Bosch](https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights)  
 - Favourite thing to do at the moment: Performing gigs with friends🎶  
