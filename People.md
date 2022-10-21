@@ -1,10 +1,10 @@
 ## Teams for Product One
 
-Team [Name to be confirmed]
+### Team [Name to be confirmed]
 
 Zac Slater + Maria Zikou
 
-Team [Name to be confirmed]
+### Team [Name to be confirmed]
 
 Sophie Yau, Ying-Chen Liu + Chiara Arrigo
 
