@@ -8,17 +8,6 @@
 * Chiara: doesn't have an idea yet, but been speaking to friends. Common problem of wanting to do a big goal, we struggle to take small steps. We think of the big thing, but don't do 5 minutes a day to do the thing. Sometimes we don't know which step to take, we've been talking about this with friends and on her design course. Seen lots of apps like reminders, but not motivating. Not helpful.
 * Maria: talking with friends, lots of friends struggle with stress and mental health. So many apps on the app store for mental health, sometimes mindfulness, not what we want at the time, we have to pay for them. Inconsistent help, crappy AI chatbots, that aren't helpful. She isn't trained, how can we help each other through art? Archiving comforting things from different stuff. How can we make a community for smaller artists and help each other connect in a way, managing emotions. There is never a designated place for archiving things. Netflix lists genres, but not emotions. Her friends write in notes app on emotions.
 
-## Joel Gethin Lewis 
-
-- aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? Joel, he/him
-- How are you feeling today? Excited!
-- What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
-- Favourite song at the moment? [Sandstone by Nathan Fake](https://www.youtube.com/watch?v=__M7OE5uVbU)
-- Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it](https://www.valiz.nl/en/publications/caps-lock.html)
-- Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
-- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
-
 ## Sophie Yau
 
 - aka Thunderous Commander ⚡ 
@@ -86,3 +75,14 @@
  [Capitalisme et schizophrénie 2 : Mille plateaux](http://www.leseditionsdeminuit.fr/livre-Capitalisme_et_schizophrénie_2___Mille_plateaux-2015-1-1-0-1.html), [1000years](https://www.aiweiwei.com/1000years)  , [The Country of 'Giant Babies': A Domestic Psychologist Examining the Chinese National Character](https://www.amazon.co.uk/Country-Giant-Babies-Psychologist-Examining/dp/7213076825)  
 - Favourite artist at the moment:   [Aiweiwei](https://www.aiweiwei.com/1000years),[Bosch](https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights)  
 - Favourite thing to do at the moment: Performing gigs with friends🎶  
+
+## Joel Gethin Lewis 
+
+- aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Joel, he/him
+- How are you feeling today? Excited!
+- What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
+- Favourite song at the moment? [Sandstone by Nathan Fake](https://www.youtube.com/watch?v=__M7OE5uVbU)
+- Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it](https://www.valiz.nl/en/publications/caps-lock.html)
+- Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
+- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
