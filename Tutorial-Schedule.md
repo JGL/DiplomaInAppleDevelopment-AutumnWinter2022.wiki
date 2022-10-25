@@ -1,4 +1,4 @@
-Tutorials take place every Monday in one session: 1030-1300
+Tutorials are one-to-one meetings between academic staff and students to cover anything from academic issues with course content or code troubleshooting to pastoral issues and broader forms of support. Tutorials take place every Monday in one session: 1030-1300.
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
