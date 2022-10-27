@@ -1,6 +1,6 @@
 ## Teams for Product One
 
-### Team [Name to be confirmed]
+### Team Fire Breathing Rubber Duckies 🔥🐤
 
 Zac Slater + Maria Zikou
 
