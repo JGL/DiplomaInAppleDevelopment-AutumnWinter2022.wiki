@@ -4,7 +4,7 @@
 
 Zac Slater + Maria Zikou
 
-### Team [Name to be confirmed]
+### Team Spicy Carbonara
 
 Sophie Yau, Ying-Chen Liu + Chiara Arrigo
 
