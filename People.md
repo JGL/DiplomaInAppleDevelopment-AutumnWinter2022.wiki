@@ -8,6 +8,8 @@ Zac Slater + Maria Zikou
 
 Sophie Yau, Ying-Chen Liu + Chiara Arrigo
 
+PRODUCT 1 NAME OF APP: UniBud
+
 ### Initial Solo Ideas:
 
 * Sophie: idea came in conversation with Zac. Instagram post. Budgeting app (Emma), says she's in the top 0.1% for food. Wants to focus on food loving community. Ideas - create new form of food social media. New food review app. Three stories of challenges: love of food, passion for trying new restaurants, Angel has the highest concentration of restaurants. 2nd year anniversary, Japanese restaurant recommended but it wasn't any good, Google reviews were out of date. Lots of dietary requirements and vibe requirements. Recently Nandem, cash only Vietnamese restaurant. No one knew about it. To encourage people to try small business restaurants. Tailored categories, how many people, autocomplete, tailored vibe, cuisine, radius of area, budget etc. Also used as travel guide, as a guide, globally, just for food. Share favourites. Most popular, new restaurants. Select like people. Friend has IBS so finds it hard to find  restaurants that cater. Lots of other apps. Most aren't social, want to focus on her generation. Only independent restaurants.
