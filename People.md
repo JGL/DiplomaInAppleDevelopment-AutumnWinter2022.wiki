@@ -58,7 +58,7 @@ PRODUCT 1 NAME OF APP: UniBud
 - How do you want people to address you? He/Him 👨🏼
 - How are you feeling today? Really fucking excited! 🥂
 - What course are you doing at UAL? [Product & Furniture Design @ Chelsea](https://www.arts.ac.uk/subjects/3d-design-and-product-design/undergraduate/ba-hons-product-and-furniture-design-chelsea) 🪑
-- Favourite song at the moment? [New Again by Kanye West](https://www.youtube.com/watch?v=X74OxXravDo) ⬛️
+- Favourite song at the moment? [HGU by Loyle Carner](https://www.youtube.com/watch?v=7zkmU47YTW8) 
 - Favourite book at the moment? [Simple by Yotam Ottolenghi](https://ottolenghi.co.uk/simple) 🍋 or [Falastin by Sami Tamimi](https://www.penguin.co.uk/books/436487/falastin-a-cookbook-by-sami-tamimi-and-tara-wigley-foreword-by-yotam-ottolenghi/9781785038723) 🇵🇸
 - Favourite artist at the moment: [Olafur Eliasson](https://olafureliasson.net) ☀️
 - Favourite thing to do at the moment: Stupid Facebook Marketplace purchases 📘
